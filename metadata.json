@@ -1,0 +1,5 @@
+{
+  "name": "Aura Voice Agent",
+  "description": "A real-time AI voice agent for customer support and call center automation.",
+  "requestFramePermissions": ["microphone"]
+}
